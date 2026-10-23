@@ -1,16 +1,48 @@
-## Hi there 👋
+# diana7373
 
-<!--
-**diana7373/diana7373** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería Informática en la Universidad de Granada.
 
-Here are some ideas to get you started:
+Me interesa el desarrollo de software, el diseño de soluciones y entender cómo funcionan las cosas por dentro.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`software development` · `problem solving` · `learning by building`
+
+---
+
+## // Sobre mí
+
+- Estudio Ingeniería Informática en la Universidad de Granada.
+- Me gusta aprender tecnologías nuevas construyendo proyectos.
+- Me interesa escribir código claro, estructurado y mantenible.
+- Actualmente, estoy ampliando mi experiencia en desarrollo de software.
+
+
+## // Tecnologías
+
+**Lenguajes**
+
+`C++` `Java` `PHP` `Ruby` `JavaScript` `Python` `Dart` `Bash`
+
+**Web**
+
+`HTML` `CSS`
+
+**Herramientas y tecnologías**
+
+`Git` `MySQL` `Docker` `Flutter` `Three.js`
+
+
+## // Proyectos seleccionados
+
+> Aquí encontrarás proyectos propios y trabajos técnicos en los que he aplicado lo aprendido.
+
+- **[Nombre del proyecto](URL_DEL_REPOSITORIO)** — Qué problema resuelve y qué has desarrollado.
+- **[Nombre del proyecto](URL_DEL_REPOSITORIO)** — Tecnologías utilizadas y principal reto técnico.
+- **[Nombre del proyecto](URL_DEL_REPOSITORIO)** — Qué aprendiste o qué funcionalidad destacable implementaste.
+
+## // Ahora mismo
+
+Profundizando en desarrollo de software, buenas prácticas y construcción de proyectos.
+
+---
+
+<sub>Construyendo, aprendiendo y mejorando una línea de código cada vez.</sub>
