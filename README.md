@@ -1,10 +1,10 @@
 <!-- Cabecera -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c084fc,100:f9a8d4&height=180&section=header&text=Hola,%20soy%20Diana&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20Universidad%20de%20Granada&descAlignY=58&descSize=16" alt="Hola, soy Diana" />
+  <img src="assets/header.svg" width="100%" alt="Diana ♡" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=C084FC&center=true&vCenter=true&width=560&lines=Desarrollo+web+full-stack+%E2%9C%A8;Videojuegos+3D+con+Three.js+y+Godot+%F0%9F%8E%AE;Dise%C3%B1o+centrado+en+el+usuario+%F0%9F%8E%A8;Aprendiendo+construyendo+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=FF5FA8&center=true&vCenter=true&width=560&lines=Desarrollo+web+full-stack+%E2%9C%A8;Videojuegos+3D+con+Three.js+y+Godot+%F0%9F%8E%AE;Dise%C3%B1o+centrado+en+el+usuario+%F0%9F%8E%A8;Aprendiendo+construyendo+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -133,4 +133,4 @@
   <sub>✦ Construyendo, aprendiendo y mejorando una línea de código cada vez ✦</sub>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f9a8d4,100:c084fc&height=100&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="gracias por pasarte" />
