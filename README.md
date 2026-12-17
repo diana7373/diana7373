@@ -17,12 +17,12 @@
 
 ## ⋆𐙚₊˚⊹♡ Sobre mí
 
-- 🎓 Estudio **Ingeniería Informática** en la **Universidad de Granada**.
-- 💻 Me gusta el desarrollo **web full-stack**: de la base de datos a la interfaz.
-- 🎮 Me encanta crear **videojuegos 3D**: modelado, iluminación, colisiones y mucho cariño.
-- 🎨 Me interesa el **diseño de interfaces** y la experiencia de usuario: que lo que construyo sea fácil y agradable de usar.
-- 🌱 Ahora mismo trabajo en **AnticipaTuDia**, una agenda accesible para alumnado de educación especial.
-- 🧩 Me gusta escribir código claro, estructurado y mantenible.
+- Estudio **Ingeniería Informática** en la **Universidad de Granada**.
+- Me gusta el desarrollo **web full-stack**: de la base de datos a la interfaz.
+- Me encanta crear **videojuegos 3D**: modelado, iluminación, colisiones y mucho cariño.
+- Me interesa el **diseño de interfaces** y la experiencia de usuario: que lo que construyo sea fácil y agradable de usar.
+- Ahora mismo trabajo en **AnticipaTuDia**, una agenda accesible para alumnado de educación especial.
+- Me gusta escribir código claro, estructurado y mantenible.
 
 ---
 
